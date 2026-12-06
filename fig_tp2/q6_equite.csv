@@ -1,0 +1,4 @@
+,Parité démographique (Δ taux positifs),Rapport F/H des taux positifs,Égalité des chances (Δ TPR),Δ FPR,Δ taux réel dans les données
+RandomForest,-0.1304,0.7195,-0.0658,-0.054,-0.1171
+AdaBoost,-0.1431,0.6966,-0.0844,-0.0644,-0.1171
+GradientBoosting,-0.1346,0.7145,-0.0681,-0.058,-0.1171

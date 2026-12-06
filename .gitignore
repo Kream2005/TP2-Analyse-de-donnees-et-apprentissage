@@ -2,7 +2,6 @@
 __pycache__/
 .ipynb_checkpoints/
 Dataset/
-fig_tp2/
 *.pdf
 *.docx
 .DS_Store

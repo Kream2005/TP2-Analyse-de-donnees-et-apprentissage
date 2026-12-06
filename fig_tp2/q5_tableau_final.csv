@@ -1,0 +1,7 @@
+modèle,config,hyper-paramètres,acc train,acc test,écart acc train-test,F1 test,AUC val,AUC test,t_fit (s),t_predict test
+RandomForest,défaut,défaut,0.9877,0.8022,0.1855,0.7544,0.8796,0.8795,12.2793,0.8111
+RandomForest,optimisé,"max_depth=20, n_estimators=100",0.8896,0.817,0.0726,0.775,0.8968,0.8967,9.0393,0.5372
+AdaBoost,défaut,défaut,0.7971,0.7928,0.0043,0.7414,0.8747,0.8729,3.1766,0.1592
+AdaBoost,optimisé,"learning_rate=1.0, max_depth=3, n_estimators=200",0.8172,0.8137,0.0035,0.7712,0.8948,0.8943,29.9434,0.6864
+GradientBoosting,défaut,défaut,0.8159,0.8111,0.0048,0.7662,0.8937,0.8923,12.4595,0.059
+GradientBoosting,optimisé,"learning_rate=0.1, max_depth=5, n_estimators=200",0.831,0.8199,0.0111,0.7798,0.9004,0.9,42.6017,0.1281

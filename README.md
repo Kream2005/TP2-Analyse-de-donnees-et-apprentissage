@@ -5,7 +5,8 @@ INSA Toulouse – 5SDBD 2026-2027
 
 ## Contenu
 
-- `tp2_apprentissage_supervise_simplifie.ipynb` : notebook du TP (pré-traitement, modèles, équité, LIME)
+- `tp2_apprentissage_supervise_simplifie.ipynb` : notebook du TP
+- `fig_tp2/` : figures générées par le notebook
 - `requirements.txt` : dépendances Python
 
 ## Données

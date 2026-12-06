@@ -1,0 +1,55 @@
+{
+ "graine": 42,
+ "tolérance parcimonie": 0.001,
+ "versions": {
+  "python": "3.12.3",
+  "scikit-learn": "1.9.1",
+  "pandas": "3.1.1",
+  "numpy": "2.5.4"
+ },
+ "partition": {
+  "entraînement": 99789,
+  "validation": 33263,
+  "test": 33263,
+  "split retenu": "A",
+  "stratification": "cible x sexe"
+ },
+ "pré-traitement": {
+  "colonnes après encodage": 75,
+  "one-hot min_frequency": 50,
+  "numériques": [
+   "AGEP",
+   "WKHP",
+   "SCHL"
+  ],
+  "catégoriels": [
+   "COW",
+   "MAR",
+   "RELP",
+   "RAC1P",
+   "metier",
+   "naissance"
+  ],
+  "binaires": [
+   "SEX",
+   "full_time"
+  ]
+ },
+ "hyper-paramètres retenus": {
+  "RandomForest": {
+   "max_depth": "20",
+   "n_estimators": "100"
+  },
+  "AdaBoost": {
+   "learning_rate": "1.0",
+   "max_depth": "3",
+   "n_estimators": "200"
+  },
+  "GradientBoosting": {
+   "learning_rate": "0.1",
+   "max_depth": "5",
+   "n_estimators": "200"
+  }
+ },
+ "modèle retenu": "GradientBoosting"
+}
